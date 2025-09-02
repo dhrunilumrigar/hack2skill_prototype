@@ -1,5 +1,9 @@
-# Python
+# Python Virtual Environment folders
+Lib/
+Scripts/
 venv/
+
+# Other Python files
 __pycache__/
 *.pyc
 
@@ -11,3 +15,4 @@ dist/
 # Other
 *.log
 .env
+prototype.db
